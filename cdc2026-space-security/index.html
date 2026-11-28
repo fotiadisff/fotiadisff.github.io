@@ -232,6 +232,11 @@
     .schedule .break td { color: #999; font-weight: 500; background: var(--bg-alt); font-size: 0.9rem; }
     .schedule .lightning td { color: var(--navy); font-weight: 600; font-size: 0.9rem; }
     .schedule .break td.time, .schedule .lightning td.time { color: #999; }
+    .lt-list { list-style: none; margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+    .lt-list li { border-left: 3px solid var(--navy); padding-left: 16px; margin-left: -2px; }
+    .lt-who { display: block; color: var(--ink); font-weight: 600; font-size: 0.97rem; line-height: 1.3; }
+    .lt-who .inst { display: block; color: #888; font-weight: 400; font-size: 0.8rem; margin-top: 1px; }
+    .lt-title { display: block; color: #444; font-weight: 500; font-size: 0.92rem; margin-top: 3px; }
 
     .collapsible {
       cursor: pointer;
@@ -370,7 +375,7 @@
       <div class="section-head"><h2>About this workshop</h2></div>
       <p>Space systems have become critical infrastructure for global communication, Earth observation, and scientific discovery. Satellite constellations, now comprising thousands of spacecraft, are projected to reach tens of thousands in the coming decade due to rapid commercialization. At the same time, renewed interest in cislunar and deep-space missions is pushing autonomous systems into increasingly remote and challenging environments. This rapid expansion, amid rising geopolitical competition in space, creates unprecedented opportunities but also introduces security and safety vulnerabilities. Beyond passive hazards such as orbital debris and space weather, space systems must increasingly contend with deliberate interference, including the jamming of satellite communication links and adversarial tracking and manipulation of sensing assets. The resource-constrained nature of space architectures, combined with reliance on wireless communication and the lack of persistent on-site monitoring, leaves them exposed to such disruptions.</p>
       <p>Control-theoretic tools for resilience and security have matured considerably in terrestrial domains, yet many of these methods do not directly translate to space. Space systems operate under severe sensing, fuel, and actuation limits, with restricted onboard computation and communication that is both delayed and intermittent. In cislunar and deep-space settings, complex gravitational dynamics pose additional challenges for estimation and control. These constraints raise a fundamental question: what does secure and safe decision-making look like when the assumptions underpinning terrestrial control no longer hold?</p>
-      <p>This workshop brings together researchers from control theory, cyber-physical security, and space systems engineering to examine vulnerabilities in space architectures and explore how control-theoretic methods can address them. The program features nine invited half-hour talks and three sessions of lightning talks by early-career researchers, covering topics such as space communications security and privacy, resilient constellation coordination, and space domain awareness.</p>
+      <p>This workshop brings together researchers from control theory, cyber-physical security, and space systems engineering to examine vulnerabilities in space architectures and explore how control-theoretic methods can address them. The program features nine invited half-hour talks and two sessions of lightning talks by early-career researchers, covering topics such as space communications security and privacy, resilient constellation coordination, and space domain awareness.</p>
     </div>
   </section>
 
@@ -452,7 +457,7 @@
             </td>
           </tr>
 
-          <tr class="lightning"><td class="time">9:40 &ndash; 10:00</td><td>Lightning Round 1</td></tr>
+          <tr class="lightning"><td class="time">9:40 &ndash; 10:00</td><td>Lightning Round 1<ul class="lt-list"><li><span class="lt-who">Jackson Artis<span class="inst">Cornell University</span></span><span class="lt-title">Leveraging the Dynamicism of Multi-Orbit Constellations to Enable Elevated Physics Informed Cybersecurity</span></li><li><span class="lt-who">Babak Rahmani<span class="inst">IEEE</span></span><span class="lt-title">Advancing Decentralized Model Predictive Control for Robust Swarm Strategies in Spacecraft Applications</span></li></ul></td></tr>
           <tr class="break"><td class="time">10:00 &ndash; 10:30</td><td>Coffee Break</td></tr>
 
           <tr>
@@ -471,7 +476,7 @@
             </td>
           </tr>
 
-          <tr class="lightning"><td class="time">11:30 &ndash; 12:00</td><td>Lightning Round 2</td></tr>
+          <tr class="lightning"><td class="time">11:30 &ndash; 12:00</td><td>Lightning Round 2<ul class="lt-list"><li><span class="lt-who">Quentin Rommel<span class="inst">UT Austin</span></span><span class="lt-title">Cislunar Pursuit&ndash;Evasion Game on Periodic and Quasi-Periodic Orbits</span></li><li><span class="lt-who">Parth Paritosh<span class="inst">DEVCOM Army Research Laboratory</span></span><span class="lt-title">Resilient Tracking: From Corrupted Observations to Malicious Agents</span></li><li><span class="lt-who">Yeongjun Jang<span class="inst">Seoul National University</span></span><span class="lt-title">On the Invariance of Risk-Sensitive LQR Gain Under Input Randomization</span></li></ul></td></tr>
           <tr class="break"><td class="time">12:00 &ndash; 14:00</td><td>Lunch Break</td></tr>
 
           <tr>
@@ -516,8 +521,7 @@
             </td>
           </tr>
 
-          <tr class="lightning"><td class="time">17:00 &ndash; 17:20</td><td>Lightning Round 3</td></tr>
-          <tr class="break"><td class="time">17:20 &ndash; 17:30</td><td>Closing Remarks</td></tr>
+          <tr class="break"><td class="time">17:00 &ndash; 17:10</td><td>Closing Remarks</td></tr>
         </tbody>
       </table>
     </div>
@@ -527,7 +531,7 @@
     <div class="container">
       <div class="section-head"><h2>Lightning Talks</h2></div>
       <div class="prose">
-        <p>In addition to the invited speakers, the workshop agenda includes three short series of lightning talks by participating early-career researchers. The purpose is twofold: to disseminate new, not necessarily complete, results from the research community; and to provide a forum for younger members of the community to showcase their work and expand their professional networks.</p>
+        <p>In addition to the invited speakers, the workshop agenda includes two short series of lightning talks by participating early-career researchers. The purpose is twofold: to disseminate new, not necessarily complete, results from the research community; and to provide a forum for younger members of the community to showcase their work and expand their professional networks.</p>
         <p>We actively solicit lightning talk contributions from early-career researchers through an open call. To submit, please fill out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSc8nEA84U5xuk_t7-lZ3uGXsTBCXP8SJHszot2a08ttphQWdQ/viewform" target="_blank" rel="noopener">lightning talk submission form</a>.</p>
       </div>
     </div>
